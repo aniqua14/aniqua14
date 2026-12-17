@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2ECC71&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Aniqua+%F0%9F%91%8B;Machine+Learning+%7C+Research+Assistant;I+build+AI+projects+from+data+to+deployment" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2ECC71&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Aniqua+%F0%9F%91%8B;Data+Scientist+%7C+Research+Assistant;I+build+AI+projects+from+data+to+deployment" alt="Typing SVG" />
 </h1>
 
 <p align="center">
@@ -12,11 +12,9 @@
 ## 👩‍💻 About me
 
 - 🔬 I'm a **Research Assistant at ULAB**, contributing to research papers, including a first-author paper on healthcare prediction.
-- 🛠️ I build end-to-end machine learning projects: cleaning the data, training the model, and deploying a working app.
+- 📊 I'm a **data scientist** who builds end-to-end projects: cleaning data, training models, analyzing results, and deploying working apps.
 - 👁️ Currently exploring **vision-language models** (AI that understands both images and text).
 - 🤝 Happy to collaborate. Reach out anytime.
-
----
 
 ## 🚀 Featured projects
 
